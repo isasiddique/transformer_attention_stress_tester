@@ -1,0 +1,28 @@
+[
+    {
+        "contextSequenceIdentifier": "SEQ-00001",
+        "transformerMatrixTelemetry": {
+            "evaluatedTokenPosition": 89287,
+            "relativeNeedleDepth": 0.082,
+            "computedAttentionScore": 0.853
+        },
+        "modelAlignmentEvaluation": {
+            "retrievalFidelityStatus": "ATTENTION_RETAINED_HIGH_FIDELITY",
+            "ColossusAgentActionDirective": "MAINTAIN_HYPERPARAMETER_WEIGHTS",
+            "pipelineResponseStatusCode": 200
+        }
+    },
+    {
+        "contextSequenceIdentifier": "SEQ-00002",
+        "transformerMatrixTelemetry": {
+            "evaluatedTokenPosition": 118215,
+            "relativeNeedleDepth": 0.788,
+            "computedAttentionScore": 0.493
+        },
+        "modelAlignmentEvaluation": {
+            "retrievalFidelityStatus": "ATTENTION_DEGRADATION_NEEDLE_LOST",
+            "ColossusAgentActionDirective": "EXECUTE_DYNAMIC_ATTENTION_WEIGHT_SCALING",
+            "pipelineResponseStatusCode": 422
+        }
+    }
+]
